@@ -11460,6 +11460,20 @@
     inv:supportingProduction <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/graphical-production/8.2.3.11/part-name-compartment/1>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/graphical-production/8.2.3.11/part-ref/1>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/graphical-production/8.2.3.11/part/1> ;
     inv:supportingSourceCell <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/notation-source/table-9/cell-2> .
 
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/notation/port-definition-node>
+    inv:alternativeRule "Prefixes, aliases, compartments and repeated boundary ports require their applicable grammar and context; this record describes the minimal representative node only." ;
+    inv:attachmentRule "The port-def production permits repeated port-t, port-b, port-l and port-r attachments; this record does not implement those layouts." ;
+    inv:compartmentRule "The port-def production permits a compartment stack. Selected content and its rendering remain separate responsibilities." ;
+    inv:condition "Represents a PortDefinition. A rounded PortUsage node or a boundary port glyph represents a different context." ;
+    inv:coverageClaim inv:RepresentativeOnly ;
+    inv:geometry "Sharp-corner rectangular definition node, checked against Table 10 and the port-def production." ;
+    inv:illustratedForms "No local redraw" ;
+    inv:labelRule "The header uses DefinitionPrefix, the port def keyword and definition-name-with-alias; the minimal Table 10 form shows the keyword and definition name." ;
+    inv:lineStyle "Solid outline in the representative definition forms; no new illustration is supplied by this profile." ;
+    inv:representedKinds "SysML PortDefinition" ;
+    inv:supportingProduction <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/graphical-production/8.2.3.12/port-def-name-compartment/1>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/graphical-production/8.2.3.12/port-def/1> ;
+    inv:supportingSourceCell <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/notation-source/table-10/cell-1> .
+
 <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/notation/port-node-boundary>
     inv:alternativeRule "All four orientations, direction glyphs, nesting and proxy alternatives require distinct checks. No direction is inferred from the undirected glyph." ;
     inv:attachmentRule "The grammar gives separate left, right, top and bottom boundary productions with position-specific labels." ;

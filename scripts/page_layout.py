@@ -9,9 +9,9 @@ import re
 ROOT=Path(__file__).resolve().parents[1]
 REPO='https://github.com/DynamicalSystemsGroup/sysml-concept-reference'
 NAV_GROUPS=[
-    ('Explore', [('Home','index.html'),('Concept browser','docs/concept-browser.html'),('Parts and ports','docs/parts-and-ports.html'),('SVG shape library','docs/svg-shapes.html'),('Notation coverage','docs/notation-coverage.html')]),
-    ('Concept profiles',[('Part usage','docs/concepts/part-usage.html'),('Part definition','docs/concepts/part-definition.html'),('Port usage','docs/concepts/port-usage.html'),('Connection usage','docs/concepts/connection-usage.html')]),
-    ('Research and data',[('Notation source register','docs/notation-register.html'),('RDF inventory','docs/rdf-inventory.html'),('Official sources','docs/official-machine-readable-specs.html'),('Language research','docs/language-research.html'),('Data downloads','data/index.html'),('SPARQL queries','queries/index.html')]),
+    ('Explore', [('Home','index.html'),('Concept browser','docs/concept-browser.html'),('Parts and ports','docs/parts-and-ports.html'),('Contextual reuse example','docs/examples/contextual-ports.html'),('SVG shape library','docs/svg-shapes.html'),('Notation coverage','docs/notation-coverage.html')]),
+    ('Concept profiles',[('Part usage','docs/concepts/part-usage.html'),('Part definition','docs/concepts/part-definition.html'),('Port usage','docs/concepts/port-usage.html'),('Port definition','docs/concepts/port-definition.html'),('Connection usage','docs/concepts/connection-usage.html')]),
+    ('Research and data',[('Migration crosswalk','docs/research/v1-v2-migration-crosswalk.html'),('Notation source register','docs/notation-register.html'),('RDF inventory','docs/rdf-inventory.html'),('Official sources','docs/official-machine-readable-specs.html'),('Language research','docs/language-research.html'),('Data downloads','data/index.html'),('SPARQL queries','queries/index.html')]),
     ('Project',[('Concept-page contract','docs/concept-page-contract.html'),('Roadmap','docs/roadmap.html'),('Publishing','docs/publishing.html')])]
 NAV=[item for _,items in NAV_GROUPS for item in items]
 

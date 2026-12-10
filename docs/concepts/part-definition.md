@@ -1,6 +1,6 @@
 # PartDefinition
 
-Status: **draft, source-checked**. Editorial explanation with separately identified source declarations and original illustrative redraws.
+Status: **draft, source-checked**. Editorial explanation with separately identified source declarations and notation evidence.
 
 Defines a reusable kind of system or system part, including features that usages of that kind can have.
 
@@ -62,7 +62,7 @@ Condition: Port definitions determine permitted port typing; the enclosing decla
 
 ## Graphical notation
 
-These are representative, source-checked variants, not an exhaustive notation grammar. The illustrations are original redraws, not official figures.
+These are representative, source-checked variants, not an exhaustive notation grammar. Illustrations are original redraws, not official figures.
 
 ### Part definition node
 

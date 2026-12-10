@@ -14,6 +14,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from build_notation import validate_index, validate_reviews, coverage, grammar_index, pdf_source
 from check_inventory import load_graph, INV
+from build_inventory import ID
 
 
 class NotationTests(unittest.TestCase):
@@ -40,16 +41,17 @@ class NotationTests(unittest.TestCase):
         g=self.graph
         self.assertEqual(len(set(g.subjects(RDF.type,INV.GraphicalProductionOccurrence))),639)
         self.assertEqual(len(set(g.subjects(RDF.type,INV.NotationSourceCell))),192)
-        self.assertEqual(len(set(g.subjects(RDF.type,INV.Notation))),6)
-        self.assertEqual(len(list(g.query((ROOT/'queries/notation-records.rq').read_text()))),6)
+        expected={ID['notation/'+n['id']] for p in self.profiles['profiles'] for n in p['notations']}
+        self.assertEqual(set(g.subjects(RDF.type,INV.Notation)),expected)
+        self.assertEqual(len(list(g.query((ROOT/'queries/notation-records.rq').read_text()))),len(expected))
         rows=list(g.query((ROOT/'queries/notation-coverage.rq').read_text()))
         self.assertEqual(sum(int(r.indexedProductions) for r in rows),639)
         self.assertEqual(sum(int(r.indexedCells) for r in rows),192)
-        self.assertEqual(sum(int(r.mappedProductions) for r in rows),23)
-        self.assertEqual(sum(int(r.mappedCells) for r in rows),7)
+        self.assertEqual(sum(int(r.mappedProductions) for r in rows),25)
+        self.assertEqual(sum(int(r.mappedCells) for r in rows),8)
         self.assertEqual(sum(int(r.auditedProductions) for r in rows),38)
         self.assertEqual(sum(int(r.auditedCells) for r in rows),12)
-        self.assertEqual(len(list(g.query((ROOT/'queries/notation-gaps.rq').read_text()))),801)
+        self.assertEqual(len(list(g.query((ROOT/'queries/notation-gaps.rq').read_text()))),798)
         self.assertEqual(report['counts']['fully_audited_production_occurrences'],38)
 
     def test_unknown_source_and_exhaustive_claims_are_rejected(self):

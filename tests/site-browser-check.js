@@ -2,7 +2,7 @@
 async page => {
   const base='http://127.0.0.1:8000',errors=[],assert=(ok,message)=>{if(!ok)throw new Error(message)};
   page.on('pageerror',error=>errors.push(error.message));
-  const routes=['/','/docs/concept-browser.html','/docs/concepts/part-usage.html','/docs/concepts/part-definition.html','/docs/concepts/port-usage.html','/docs/concepts/connection-usage.html','/docs/rdf-inventory.html','/docs/research/property-rules.html','/docs/notation-coverage.html','/docs/notation-register.html','/docs/svg-shapes.html','/data/index.html','/queries/index.html','/docs/concept-page-contract.html','/docs/language-research.html','/docs/official-machine-readable-specs.html','/docs/publishing.html','/docs/repository.html','/docs/research/archify-design-patterns.html','/docs/research/notation-coverage-method.html','/docs/research/notation-evidence.html','/docs/research/site-redesign-audit.html','/docs/roadmap.html','/docs/svg-shapes-guide.html','/docs/parts-and-ports.html','/docs/parts-ports-notation-audit.html','/docs/research/parts-notation-audit.html','/docs/research/ports-notation-audit.html','/docs/research/parts-ports-shared-rules.html'];
+  const routes=['/','/docs/concept-browser.html','/docs/concepts/part-usage.html','/docs/concepts/part-definition.html','/docs/concepts/port-usage.html','/docs/concepts/port-definition.html','/docs/concepts/connection-usage.html','/docs/examples/contextual-ports.html','/docs/research/v1-v2-migration-crosswalk.html','/docs/rdf-inventory.html','/docs/research/property-rules.html','/docs/notation-coverage.html','/docs/notation-register.html','/docs/svg-shapes.html','/data/index.html','/queries/index.html','/docs/concept-page-contract.html','/docs/language-research.html','/docs/official-machine-readable-specs.html','/docs/publishing.html','/docs/repository.html','/docs/research/archify-design-patterns.html','/docs/research/notation-coverage-method.html','/docs/research/notation-evidence.html','/docs/research/site-redesign-audit.html','/docs/roadmap.html','/docs/svg-shapes-guide.html','/docs/parts-and-ports.html','/docs/parts-ports-notation-audit.html','/docs/research/parts-notation-audit.html','/docs/research/ports-notation-audit.html','/docs/research/parts-ports-shared-rules.html'];
   for(const width of [1440,390,320]){
     await page.setViewportSize({width,height:900});
     for(const route of routes){
@@ -26,7 +26,7 @@ async page => {
   await page.locator('#property-view').selectOption('replaced');assert(await page.locator('.property-table tbody tr').count()===3,'Replaced view changed');
   await page.locator('#property-search').fill('no-matching-property');assert(await page.locator('.property-table').innerText()==='No declarations match this view.','Property empty state');
   await page.locator('#property-search').fill('');await page.locator('#property-view').selectOption('effective');
-  for(const name of ['PortUsage','ConnectionUsage','PartDefinition','PartUsage']){
+  for(const name of ['PortUsage','PortDefinition','ConnectionUsage','PartDefinition','PartUsage']){
     await page.locator('#concepts').getByRole('button',{name,exact:true}).click();assert(await page.locator('#detail>h2').innerText()===name,'Concept selection');
     const hash=new URL(page.url()).hash;await page.locator('.shell>.section-nav [data-section-target="properties"]').click();
     assert(new URL(page.url()).hash===hash,'Section replaced concept hash');assert(await page.evaluate(()=>document.activeElement.id)==='properties','Section focus');

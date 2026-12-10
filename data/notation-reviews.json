@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope": "Reconciliation of the six existing grouped records and shared convention summaries; representative coverage only",
+  "scope": "Reconciliation of configured grouped records and shared convention summaries; representative coverage only",
   "notations": [
     {
       "id": "part-node",
@@ -89,6 +89,27 @@
       "alternatives": "Reference, elongated nested and proxy layouts remain deferred. The selected audit retains the port/port-usage spelling mismatch and keeps these cases separate.",
       "represents": "SysML PortUsage and restricted proxy connection points",
       "coverage_claim": "RepresentativeOnly"
+    },
+    {
+      "id": "port-definition-node",
+      "production_ids": [
+        "8.2.3.12/port-def/1",
+        "8.2.3.12/port-def-name-compartment/1"
+      ],
+      "table_cell_ids": [
+        "table-10/cell-1"
+      ],
+      "geometry": "Sharp-corner rectangular definition node, checked against Table 10 and the port-def production.",
+      "line_style": "Solid outline in the representative definition forms; no new illustration is supplied by this profile.",
+      "labels": "The header uses DefinitionPrefix, the port def keyword and definition-name-with-alias; the minimal Table 10 form shows the keyword and definition name.",
+      "compartments": "The port-def production permits a compartment stack. Selected content and its rendering remain separate responsibilities.",
+      "attachments": "The port-def production permits repeated port-t, port-b, port-l and port-r attachments; this record does not implement those layouts.",
+      "applicability": "Represents a PortDefinition. A rounded PortUsage node or a boundary port glyph represents a different context.",
+      "alternatives": "Prefixes, aliases, compartments and repeated boundary ports require their applicable grammar and context; this record describes the minimal representative node only.",
+      "represents": "SysML PortDefinition",
+      "coverage_claim": "RepresentativeOnly",
+      "reviewed_on": "2026-12-10",
+      "review_method": "Rendered and inspected hash-pinned SysML Language PDF physical pages 94 and 242 (printed 62 and 210); source-description-only profile record. Existing SVG component support is tracked separately."
     },
     {
       "id": "connection-edge-node",

@@ -1,9 +1,9 @@
 {
-  "focus_metaclasses": 17,
-  "detailed_metaclasses": 25,
-  "declared_properties": 180,
-  "constraint_names": 218,
-  "source_reference_records": 617,
+  "focus_metaclasses": 18,
+  "detailed_metaclasses": 26,
+  "declared_properties": 181,
+  "constraint_names": 222,
+  "source_reference_records": 624,
   "external_type_references": [
     "https://www.omg.org/spec/UML/20161101/PrimitiveTypes.xmi#Boolean",
     "https://www.omg.org/spec/UML/20161101/PrimitiveTypes.xmi#String"
@@ -16,7 +16,7 @@
     "Property resolution does not execute all UML/SysML semantic constraints",
     "No full-language, library, or conformance claim"
   ],
-  "property_explanations": 164,
-  "normalized_properties": 180,
+  "property_explanations": 165,
+  "normalized_properties": 181,
   "supporting_artifacts": 4
 }

@@ -1,5 +1,5 @@
 {
-  "scope": "Four selected class declarations; not a complete PDF or seed reconciliation",
+  "scope": "5 selected class declarations; not a complete PDF or seed reconciliation",
   "concepts": [
     {
       "concept": "PartUsage",
@@ -15,6 +15,17 @@
     {
       "concept": "PartDefinition",
       "seed_section": "8.3.11.2",
+      "status": "SelectedFieldsMatch",
+      "checked": [
+        "direct bases",
+        "declared property names/types/bounds/derivation/ordering/subsets/redefinitions",
+        "constraint names"
+      ],
+      "differences": []
+    },
+    {
+      "concept": "PortDefinition",
+      "seed_section": "8.3.12.5",
       "status": "SelectedFieldsMatch",
       "checked": [
         "direct bases",

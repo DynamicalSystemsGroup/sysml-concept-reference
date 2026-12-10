@@ -4,6 +4,8 @@ Use this reference to connect definitions, usages, ownership, composition and po
 
 This is a source-reviewed reference slice. The example has not been parser-validated or executed. The source is OMG SysML 2.0 Language, `formal/2026-03-02`; PDF page links below use one-based viewer pages, with the printed page number stated separately.
 
+For a second example with two component contexts, explicit specialization and directed/conjugated interfaces, follow [Contextual reuse and ports](examples/contextual-ports.md). The [v1-to-v2 migration crosswalk](research/v1-v2-migration-crosswalk.md) connects the concepts below to formal transformation rules and preservation observations.
+
 ## Start with the distinction
 
 | Concept | Question it answers | In the assembly example |
@@ -16,7 +18,7 @@ This is a source-reviewed reference slice. The example has not been parser-valid
 
 A usage declaration describes features and their constraints; it is not evidence that a runtime object has been instantiated. A definition's features can be inherited by usages typed by it. [§7.6.1, printed 31–32 / PDF 63–64](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=63), [§7.11, printed 58–61 / PDF 90–93](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=90), [§7.12, printed 61–63 / PDF 93–95](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=93).
 
-The detailed profiles cover [PartDefinition](concepts/part-definition.md), [PartUsage](concepts/part-usage.md), [PortUsage](concepts/port-usage.md) and [ConnectionUsage](concepts/connection-usage.md). PortDefinition is explained here and linked to its [original declaration](https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortDefinition); a full extracted property profile for it is still a separate inventory gap.
+The detailed profiles cover [PartDefinition](concepts/part-definition.md), [PartUsage](concepts/part-usage.md), [PortDefinition](concepts/port-definition.md), [PortUsage](concepts/port-usage.md) and [ConnectionUsage](concepts/connection-usage.md). PortDefinition now has an extracted property profile linked to its [original declaration](https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortDefinition). The conjugation metaclasses remain separate profile-coverage work.
 
 ## Follow the assembly
 

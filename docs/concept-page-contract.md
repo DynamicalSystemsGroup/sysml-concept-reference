@@ -1,6 +1,6 @@
 # Concept-page contract
 
-Contract version 1. The first implementation covers [PartUsage](concepts/part-usage.md), [PartDefinition](concepts/part-definition.md), [PortUsage](concepts/port-usage.md) and [ConnectionUsage](concepts/connection-usage.md). These are source-checked drafts for review, not user-approved or normative interpretations.
+Contract version 1. The current implementation covers [PartUsage](concepts/part-usage.md), [PartDefinition](concepts/part-definition.md), [PortUsage](concepts/port-usage.md), [PortDefinition](concepts/port-definition.md) and [ConnectionUsage](concepts/connection-usage.md). These are source-checked drafts for review, not user-approved or normative interpretations.
 
 ## Required content
 
@@ -35,6 +35,8 @@ Same-name declarations are not automatically the same property. Unresolved compe
 Representative variants have been checked against rendered official pages; graphical grammar declarations are now indexed in the [source register](notation-register.md), with a bounded [parts-and-ports source audit](parts-ports-notation-audit.md) recording local alternatives and explicit rendering/dependency deferrals. The rest of the graphical grammar remains outside that audit. A concept may have several valid representations. Visual nesting is not converted automatically into a semantic ownership or composition statement.
 
 Illustrations in `docs/assets/notation/` are original vector redraws based on the cited syntax. They are not copied official figures. The shared [assembly example](../data/examples/assembly.sysml) is source-reviewed but has not been run through a SysML parser or semantic engine.
+
+The [contextual reuse and ports example](examples/contextual-ports.md) adds expected observations and deliberate differences for future checks. It is an original native-v2 model with the same source-review boundary. The [migration crosswalk](research/v1-v2-migration-crosswalk.md) links selected source constructs and transformation rules to preservation questions; it does not turn those expectations into observed engine results.
 
 ## Implementation and validation
 

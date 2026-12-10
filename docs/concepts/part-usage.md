@@ -1,6 +1,6 @@
 # PartUsage
 
-Status: **draft, source-checked**. Editorial explanation with separately identified source declarations and original illustrative redraws.
+Status: **draft, source-checked**. Editorial explanation with separately identified source declarations and notation evidence.
 
 Describes a system or system part in a context. A definition describes its kind; multiple usages can share that kind.
 
@@ -71,7 +71,7 @@ Condition: The port typing and context-specific referentiality rules apply indep
 
 ## Graphical notation
 
-These are representative, source-checked variants, not an exhaustive notation grammar. The illustrations are original redraws, not official figures.
+These are representative, source-checked variants, not an exhaustive notation grammar. Illustrations are original redraws, not official figures.
 
 ### Composite and referential part usages
 

@@ -48,10 +48,20 @@ class ProfileTests(unittest.TestCase):
 
     def conforms(self):return validate(self.g,shacl_graph=str(ROOT/"data/rdf/shapes.ttl"),inference="none")[0]
 
-    def test_four_profiles_have_explanations_for_every_active_property(self):
-        profiles=list(self.g.subjects(RDF.type,INV.ConceptProfile));self.assertEqual(len(profiles),4)
+    def test_selected_profiles_have_explanations_for_every_active_property(self):
+        configured=json.loads((ROOT/"data/concept-profiles.json").read_text())["profiles"]
+        expected={"PartUsage","PartDefinition","PortUsage","ConnectionUsage","PortDefinition"}
+        self.assertEqual({p["name"] for p in configured},expected)
+        self.assertEqual(len(configured),len(expected))
+        profiles=list(self.g.subjects(RDF.type,INV.ConceptProfile))
+        self.assertEqual(len(profiles),len(configured))
+        self.assertEqual({str(self.g.value(self.g.value(p,INV.concept),RDFS.label)) for p in profiles},expected)
+        self.assertEqual({str(self.g.value(self.g.value(p,INV.concept),DCTERMS.source)) for p in profiles},
+                         {p["concept_source"] for p in configured})
         for profile in profiles:
             concept=self.g.value(profile,INV.concept)
+            self.assertEqual(self.g.value(concept,INV.isFocus),Literal(True))
+            self.assertTrue(list(self.g.objects(concept,INV.effectiveProperty)))
             for prop in self.g.objects(concept,INV.effectiveProperty):
                 self.assertTrue(self.g.value(prop,DCTERMS.description),str(prop))
                 self.assertEqual(self.g.value(prop,INV.descriptionStatus),INV.EditorialSummary)

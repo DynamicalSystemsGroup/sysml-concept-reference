@@ -436,7 +436,7 @@ Role: RepresentativeNotation. Caption: [PDF 94](https://www.omg.org/spec/SysML/2
 
 | Source cell | Label | Location | Representative mapping | Source audit |
 |---|---|---|---|---|
-| `table-10/cell-1` | Port Definition | [PDF 94](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=94) | Unmapped | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
+| `table-10/cell-1` | Port Definition | [PDF 94](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=94) | port-definition-node | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
 | `table-10/cell-2` | Port | [PDF 94](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=94) | port-node-boundary | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
 | `table-10/cell-3` | Ports Compartment | [PDF 94](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=94) | Unmapped | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
 | `table-10/cell-4` | Directed Features Compartment | [PDF 94](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=94) | Unmapped | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
@@ -446,8 +446,8 @@ Role: RepresentativeNotation. Caption: [PDF 94](https://www.omg.org/spec/SysML/2
 | Source occurrence | Operator | Location | Representative mapping | Source audit |
 |---|---|---|---|---|
 | `8.2.3.12/definition-node/1` | `=¦` (partial) | [PDF 242](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=242) | Unmapped | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
-| `8.2.3.12/port-def/1` | `=` | [PDF 242](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=242) | Unmapped | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
-| `8.2.3.12/port-def-name-compartment/1` | `=` | [PDF 242](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=242) | Unmapped | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
+| `8.2.3.12/port-def/1` | `=` | [PDF 242](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=242) | port-definition-node | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
+| `8.2.3.12/port-def-name-compartment/1` | `=` | [PDF 242](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=242) | port-definition-node | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
 | `8.2.3.12/usage-node/1` | `=¦` (partial) | [PDF 242](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=242) | Unmapped | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
 | `8.2.3.12/port-usage/1` | `=` | [PDF 242](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=242) | port-node-boundary | [Audited; rendering scope separate](parts-ports-notation-audit.md) |
 | `8.2.3.12/port-name-compartment/1` | `=` | [PDF 243](https://www.omg.org/spec/SysML/2.0/Language/PDF#page=243) | port-node-boundary | [Audited; rendering scope separate](parts-ports-notation-audit.md) |

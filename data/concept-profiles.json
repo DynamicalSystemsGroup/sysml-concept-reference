@@ -198,6 +198,152 @@
       "example_status": "SourceReviewedNotExecuted"
     },
     {
+      "name": "PortDefinition",
+      "slug": "port-definition",
+      "concept_source": "https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortDefinition",
+      "purpose": "Defines a reusable kind of connection point through which external entities can connect to and interact with a system or part of a system.",
+      "evidence": [
+        {
+          "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=93",
+          "locator": "§7.12.1 Ports Overview",
+          "pdf_page": 93,
+          "printed_page": 61
+        },
+        {
+          "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=95",
+          "locator": "§7.12.2–3 Port Definitions and Usages; Conjugated Port Definitions and Usages",
+          "pdf_page": 95,
+          "printed_page": 63
+        },
+        {
+          "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=326",
+          "locator": "§8.3.12.5 PortDefinition: description, general classes, attribute and constraints",
+          "pdf_page": 326,
+          "printed_page": 294
+        },
+        {
+          "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=327",
+          "locator": "§8.3.12.5 PortDefinition: completion of conjugated-definition constraint and owned-usage constraint",
+          "pdf_page": 327,
+          "printed_page": 295
+        }
+      ],
+      "learning_points": [
+        "A PortDefinition specializes both OccurrenceDefinition and KerML Structure. It must directly or indirectly specialize the library definition Ports::Port.",
+        "Only port definitions can type port usages. Mount is the reusable kind in the example; hub and mount are separate port usages typed by that kind.",
+        "Features of a port definition other than nested port usages must be referential (non-composite). Nested port usages are the explicit exception to this restriction.",
+        "Every non-conjugated port definition implicitly owns one conjugated port definition. Conjugation reverses in and out directions while leaving inout unchanged.",
+        "The derived conjugatedPortDefinition property has declared multiplicity 0..1. A separate constraint requires exactly one conjugated definition for a non-conjugated PortDefinition; the declared bound alone does not make it optional in that case."
+      ],
+      "example_focus": "Mount is declared once with port def and reused as the type of Wheel::hub and Axle::mount. The enclosing part definitions declare those port usages; declaring Mount alone does not create either usage. The connection link references the two contextual ports without defining a transfer.",
+      "example_evidence": [
+        {
+          "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=94",
+          "locator": "Table 10, Port Definition: port def declaration",
+          "pdf_page": 94,
+          "printed_page": 62
+        },
+        {
+          "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=95",
+          "locator": "§7.12.2 Port Definitions and Usages: port definition and typed port usage",
+          "pdf_page": 95,
+          "printed_page": 63
+        },
+        {
+          "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=93",
+          "locator": "§7.11.2 Part Definitions and Usages",
+          "pdf_page": 93,
+          "printed_page": 61
+        },
+        {
+          "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=103",
+          "locator": "§7.13.2 Connection Definitions and Usages: binary connection shorthand",
+          "pdf_page": 103,
+          "printed_page": 71
+        }
+      ],
+      "relationships": [
+        {
+          "target_source": "https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortUsage",
+          "kind": "typing",
+          "description": "Port usages can use the kind introduced by a port definition; Mount types both port usages in the example.",
+          "condition": "A port usage may only be defined by port definitions. Typing identifies its kind; it does not transfer ownership of the port definition to the usage.",
+          "evidence": [
+            {
+              "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=95",
+              "locator": "§7.12.2 Port Definitions and Usages",
+              "pdf_page": 95,
+              "printed_page": 63
+            }
+          ]
+        },
+        {
+          "target_source": "https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Parts-PartDefinition",
+          "kind": "feature context",
+          "description": "A part definition can declare port usages typed by a separately declared port definition, as Wheel and Axle do with Mount.",
+          "condition": "The part definition provides the context for the port usage declaration. The PortDefinition remains the reusable type of that feature.",
+          "evidence": [
+            {
+              "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=95",
+              "locator": "§7.12.2 Port Definitions and Usages: FuelingPort and FuelTank",
+              "pdf_page": 95,
+              "printed_page": 63
+            }
+          ]
+        },
+        {
+          "target_source": "https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Parts-PartUsage",
+          "kind": "feature context",
+          "description": "Port usages typed by a port definition can be features of a part usage, including ports inherited from its defining part type.",
+          "condition": "The owning context and applicable port-specialization constraints still apply; sharing a port definition does not merge the contextual port usages.",
+          "evidence": [
+            {
+              "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=95",
+              "locator": "§7.12.2 Port Definitions and Usages",
+              "pdf_page": 95,
+              "printed_page": 63
+            },
+            {
+              "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=327",
+              "locator": "§8.3.12.6 PortUsage: checkPortUsageOwnedPortSpecialization",
+              "pdf_page": 327,
+              "printed_page": 295
+            }
+          ]
+        }
+      ],
+      "notations": [
+        {
+          "id": "port-definition-node",
+          "title": "Port definition node",
+          "context": "Definition node in a structural view",
+          "description": "A minimal port definition node is a sharp-corner rectangle headed «port def» with a definition name. Table 10 also shows a compartment stack, and the full port-def production permits repeated boundary ports on each side. Prefixes, aliases, compartments and boundary-port layout require additional handling beyond the minimal glyph. This record supplies a source description only.",
+          "evidence": [
+            {
+              "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=94",
+              "locator": "Table 10, Port Definition",
+              "pdf_page": 94,
+              "printed_page": 62
+            },
+            {
+              "url": "https://www.omg.org/spec/SysML/2.0/Language/PDF#page=242",
+              "locator": "§8.2.3.12 Ports Graphical Notation: port-def and port-def-name-compartment",
+              "pdf_page": 242,
+              "printed_page": 210
+            }
+          ]
+        }
+      ],
+      "caveats": [
+        "ConjugatedPortDefinition is retained as a referenced property type. Full profiles for ConjugatedPortDefinition and PortConjugation remain further coverage; this profile does not inventory their declarations or execute conjugation.",
+        "This page covers the SysML v2 metaclass PortDefinition and its full-node notation. It does not assert a mapping to SysML v1 full-port semantics.",
+        "The profile notation is a source description without a new illustration. The minimal reusable glyph does not implement every graphical production or establish model validity."
+      ],
+      "status": "DraftSourceChecked",
+      "example_file": "data/examples/assembly.sysml",
+      "example_status": "SourceReviewedNotExecuted"
+    },
+    {
       "name": "PortUsage",
       "slug": "port-usage",
       "concept_source": "https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortUsage",

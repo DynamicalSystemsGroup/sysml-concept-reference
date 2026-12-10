@@ -655,6 +655,10 @@
       "description": "The part definitions among this part usage\u2019s item-definition types."
     },
     {
+      "source": "https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortDefinition-conjugatedPortDefinition",
+      "description": "The conjugated port definition derived from this definition\u2019s owned members. Its declared 0..1 bound is refined by the constraint requiring exactly one for a non-conjugated PortDefinition."
+    },
+    {
       "source": "https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortUsage-portDefinition",
       "description": "The port definitions typing this port usage; all its occurrence-definition types must be port definitions."
     }

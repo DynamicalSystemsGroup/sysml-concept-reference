@@ -21,7 +21,7 @@ XMI = "{http://www.omg.org/spec/XMI/20161101}"
 FOCUS = {
     "KerML": {"Element", "Relationship", "Namespace", "Membership", "OwningMembership",
               "Type", "Classifier", "FeatureMembership", "Feature", "TypeFeaturing"},
-    "SysML": {"Definition", "Usage", "ReferenceUsage", "PartDefinition", "PartUsage", "PortUsage", "ConnectionUsage"},
+    "SysML": {"Definition", "Usage", "ReferenceUsage", "PartDefinition", "PartUsage", "PortDefinition", "PortUsage", "ConnectionUsage"},
 }
 # Editorial summaries, kept separate from extracted declarations and source text.
 SUMMARIES = {
@@ -40,6 +40,7 @@ SUMMARIES = {
     "Definition": "A SysML classifier that defines a reusable kind of modeled entity.",
     "Usage": "A SysML feature describing use of a kind of entity in a modeling context.",
     "ReferenceUsage": "A usage constrained to be referential rather than composite.",
+    "PortDefinition": "Defines a reusable kind of interaction point through which external entities can connect to a system or part.",
     "PortUsage": "A usage of a port definition, providing an interaction point in a structural context.",
     "ConnectionUsage": "A part usage and connector usage representing a connection with explicit end features.",
     "ConnectorAsUsage": "A SysML usage that also has the end relationships of a KerML connector.",

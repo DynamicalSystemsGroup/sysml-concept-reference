@@ -4,11 +4,11 @@ A source index and review ledger for OMG SysML 2.0 Part 1, **formal/2026-03-02**
 
 **192 labeled source cells** across **26 Clause 7 tables**; **639 graphical grammar production occurrences** under **523 names**, across **27 subsections**.
 
-Current curated coverage: **6 grouped notation records**, **4 SVG files**, **23 mapped production occurrences**, **7 mapped source cells**. Mappings provide representative support; none establishes exhaustive coverage of a source cell or production.
+Current curated coverage: **7 grouped notation records**, **4 SVG files**, **25 mapped production occurrences**, **8 mapped source cells**. Mappings provide representative support; none establishes exhaustive coverage of a source cell or production.
 
 Notation records are counted independently of evidence links. A record may group several forms; a mapping does not exhaust all alternatives in its source.
 
-Unmapped work queue: **185 labeled source cells** and **616 production occurrences**. These are two overlapping source inventories, not numbers to add into a missing-symbol total.
+Unmapped work queue: **184 labeled source cells** and **614 production occurrences**. These are two overlapping source inventories, not numbers to add into a missing-symbol total.
 
 ## Counting and review stages
 
@@ -39,7 +39,7 @@ The source-cell count retains distinct labeled cells and repeated labels. It exc
 | [8.2.3.9 Occurrences](notation-register.md#8239) | 50 | 10 | 0 | 0 | 0 | 0 |
 | [8.2.3.10 Items](notation-register.md#82310) | 12 | 3 | 0 | 0 | 0 | 0 |
 | [8.2.3.11 Parts](notation-register.md#82311) | 18 | 8 | 5 | 3 | 18 | 8 |
-| [8.2.3.12 Ports](notation-register.md#82312) | 20 | 4 | 9 | 1 | 20 | 4 |
+| [8.2.3.12 Ports](notation-register.md#82312) | 20 | 4 | 11 | 2 | 20 | 4 |
 | [8.2.3.13 Connections](notation-register.md#82313) | 39 | 13 | 9 | 3 | 0 | 0 |
 | [8.2.3.14 Interfaces](notation-register.md#82314) | 17 | 6 | 0 | 0 | 0 | 0 |
 | [8.2.3.15 Allocations](notation-register.md#82315) | 14 | 5 | 0 | 0 | 0 | 0 |
@@ -139,6 +139,25 @@ Illustrated forms: Source description only; no local redraw.
 | Represents | SysML PortUsage and restricted proxy connection points |
 
 Source production mappings: `8.2.3.12/port-l/1`, `8.2.3.12/port-r/1`, `8.2.3.12/port-t/1`, `8.2.3.12/port-b/1`, `8.2.3.12/proxy-v/1`, `8.2.3.12/proxy-h/1`.
+
+### Port definition node
+
+A minimal port definition node is a sharp-corner rectangle headed «port def» with a definition name. Table 10 also shows a compartment stack, and the full port-def production permits repeated boundary ports on each side. Prefixes, aliases, compartments and boundary-port layout require additional handling beyond the minimal glyph. This record supplies a source description only.
+
+Illustrated forms: Source description only; no local redraw.
+
+| Property | Recorded rule |
+|---|---|
+| Geometry | Sharp-corner rectangular definition node, checked against Table 10 and the port-def production. |
+| Line style | Solid outline in the representative definition forms; no new illustration is supplied by this profile. |
+| Labels | The header uses DefinitionPrefix, the port def keyword and definition-name-with-alias; the minimal Table 10 form shows the keyword and definition name. |
+| Compartments | The port-def production permits a compartment stack. Selected content and its rendering remain separate responsibilities. |
+| Attachments | The port-def production permits repeated port-t, port-b, port-l and port-r attachments; this record does not implement those layouts. |
+| Applicability | Represents a PortDefinition. A rounded PortUsage node or a boundary port glyph represents a different context. |
+| Alternatives | Prefixes, aliases, compartments and repeated boundary ports require their applicable grammar and context; this record describes the minimal representative node only. |
+| Represents | SysML PortDefinition |
+
+Source production mappings: `8.2.3.12/port-def/1`, `8.2.3.12/port-def-name-compartment/1`.
 
 ### Binary edge and connection node
 

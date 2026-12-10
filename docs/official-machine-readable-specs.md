@@ -49,6 +49,8 @@ KerML §§10.2–10.3 define KPAR as a ZIP project archive, with top-level `.pro
 
 OMG also lists a normative [SysML v1-to-v2 transformation XMI](https://www.omg.org/spec/SysML/20250201/SysMLv1Tov2.xmi), and an informative [Simple Vehicle example](https://www.omg.org/spec/SysML/2.0). Neither should be merged into the core metaclass inventory. Transformation coverage and examples can be tracked separately.
 
+The [migration crosswalk](research/v1-v2-migration-crosswalk.md) now tracks selected Part 2 rules against target concepts and proposed observations. It is a source study, not an execution or consistency audit of the transformation XMI. The [contextual reuse example](examples/contextual-ports.md) is an original native-v2 design with explicit expected observations, rather than a converter output.
+
 ## Proposed extraction and reconciliation
 
 1. Pin the official artifacts in a source manifest with URL, release, OMG document ID, retrieval date, byte hash, embedded namespaces and licensing reference. Resolve external XMI references explicitly and retain unresolved references as failures.

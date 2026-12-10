@@ -40,6 +40,9 @@
 <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Parts-PartUsage>
     inv:hasProfile <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/profile/part-usage> .
 
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition>
+    inv:hasProfile <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/profile/port-definition> .
+
 <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortUsage>
     inv:hasProfile <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/profile/port-usage> .
 
@@ -127,6 +130,34 @@ package AssemblyExample {
     inv:evidence <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=72>, <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=93> ;
     inv:verificationStatus inv:SourceReviewedNotExecuted .
 
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/example/port-definition>
+    dct:description "Mount is declared once with port def and reused as the type of Wheel::hub and Axle::mount. The enclosing part definitions declare those port usages; declaring Mount alone does not create either usage. The connection link references the two contextual ports without defining a transfer." ;
+    rdf:type inv:Example ;
+    inv:code """// Original documentation example. Source-reviewed; not parser-validated.
+package AssemblyExample {
+    port def Mount;
+
+    part def Wheel {
+        port hub : Mount;
+    }
+
+    part def Axle {
+        port mount : Mount;
+    }
+
+    part def Assembly {
+        part wheel : Wheel;
+        part axle : Axle;
+        ref part spare : Wheel[0..1];
+        connection link connect axle.mount to wheel.hub;
+    }
+
+    part assembly : Assembly;
+}
+""" ;
+    inv:evidence <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=103>, <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=93>, <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=94>, <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=95> ;
+    inv:verificationStatus inv:SourceReviewedNotExecuted .
+
 <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/example/port-usage>
     dct:description "hub and mount are port usages typed by Mount. The connection refers to them through axle.mount and wheel.hub. The example uses no directional arrows or transfer behavior." ;
     rdf:type inv:Example ;
@@ -196,6 +227,16 @@ package AssemblyExample {
     inv:context "Usage nodes in structural views" ;
     inv:depictionStatus inv:OriginalRedraw ;
     inv:evidence <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=241> ;
+    inv:verificationStatus inv:RepresentativeNotationVisuallyChecked .
+
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/notation/port-definition-node>
+    dct:description "A minimal port definition node is a sharp-corner rectangle headed «port def» with a definition name. Table 10 also shows a compartment stack, and the full port-def production permits repeated boundary ports on each side. Prefixes, aliases, compartments and boundary-port layout require additional handling beyond the minimal glyph. This record supplies a source description only." ;
+    rdf:type inv:Notation ;
+    rdfs:label "Port definition node" ;
+    inv:concept <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition> ;
+    inv:context "Definition node in a structural view" ;
+    inv:depictionStatus inv:SourceDescriptionOnly ;
+    inv:evidence <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=242>, <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=94> ;
     inv:verificationStatus inv:RepresentativeNotationVisuallyChecked .
 
 <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/notation/port-node-boundary>
@@ -331,6 +372,50 @@ package AssemblyExample {
     inv:relationKind "nested port" ;
     inv:toConcept <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortUsage> .
 
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/profile/port-definition>
+    dct:description "Defines a reusable kind of connection point through which external entities can connect to and interact with a system or part of a system." ;
+    rdf:type inv:ConceptProfile ;
+    inv:caveat "ConjugatedPortDefinition is retained as a referenced property type. Full profiles for ConjugatedPortDefinition and PortConjugation remain further coverage; this profile does not inventory their declarations or execute conjugation.", "The profile notation is a source description without a new illustration. The minimal reusable glyph does not implement every graphical production or establish model validity.", "This page covers the SysML v2 metaclass PortDefinition and its full-node notation. It does not assert a mapping to SysML v1 full-port semantics." ;
+    inv:concept <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition> ;
+    inv:evidence <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=326>, <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=327>, <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=93>, <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=95> ;
+    inv:evidenceStatus inv:EditorialSummary ;
+    inv:hasExample <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/example/port-definition> ;
+    inv:hasNotation <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/notation/port-definition-node> ;
+    inv:hasRelationship <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/profile/port-definition/relationship/1>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/profile/port-definition/relationship/2>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/profile/port-definition/relationship/3> ;
+    inv:learningPoint "A PortDefinition specializes both OccurrenceDefinition and KerML Structure. It must directly or indirectly specialize the library definition Ports::Port.", "Every non-conjugated port definition implicitly owns one conjugated port definition. Conjugation reverses in and out directions while leaving inout unchanged.", "Features of a port definition other than nested port usages must be referential (non-composite). Nested port usages are the explicit exception to this restriction.", "Only port definitions can type port usages. Mount is the reusable kind in the example; hub and mount are separate port usages typed by that kind.", "The derived conjugatedPortDefinition property has declared multiplicity 0..1. A separate constraint requires exactly one conjugated definition for a non-conjugated PortDefinition; the declared bound alone does not make it optional in that case." ;
+    inv:profilePage "concepts/port-definition.md" ;
+    inv:profileStatus inv:DraftSourceChecked .
+
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/profile/port-definition/relationship/1>
+    dct:description "Port usages can use the kind introduced by a port definition; Mount types both port usages in the example." ;
+    rdf:type inv:ConceptRelationship ;
+    inv:condition "A port usage may only be defined by port definitions. Typing identifies its kind; it does not transfer ownership of the port definition to the usage." ;
+    inv:evidence <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=95> ;
+    inv:evidenceStatus inv:EditorialSummary ;
+    inv:fromConcept <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition> ;
+    inv:relationKind "typing" ;
+    inv:toConcept <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortUsage> .
+
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/profile/port-definition/relationship/2>
+    dct:description "A part definition can declare port usages typed by a separately declared port definition, as Wheel and Axle do with Mount." ;
+    rdf:type inv:ConceptRelationship ;
+    inv:condition "The part definition provides the context for the port usage declaration. The PortDefinition remains the reusable type of that feature." ;
+    inv:evidence <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=95> ;
+    inv:evidenceStatus inv:EditorialSummary ;
+    inv:fromConcept <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition> ;
+    inv:relationKind "feature context" ;
+    inv:toConcept <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Parts-PartDefinition> .
+
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/profile/port-definition/relationship/3>
+    dct:description "Port usages typed by a port definition can be features of a part usage, including ports inherited from its defining part type." ;
+    rdf:type inv:ConceptRelationship ;
+    inv:condition "The owning context and applicable port-specialization constraints still apply; sharing a port definition does not merge the contextual port usages." ;
+    inv:evidence <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=327>, <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=95> ;
+    inv:evidenceStatus inv:EditorialSummary ;
+    inv:fromConcept <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition> ;
+    inv:relationKind "feature context" ;
+    inv:toConcept <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Parts-PartUsage> .
+
 <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/profile/port-usage>
     dct:description "Describes an interaction point in a structural context, typed by a port definition." ;
     rdf:type inv:ConceptProfile ;
@@ -387,7 +472,7 @@ package AssemblyExample {
     inv:pdfPage "103"^^xsd:integer ;
     inv:printedPage "71"^^xsd:integer ;
     inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/46e6c0476a6f1f34f367d57e039d56659bff75e41d2e4b3d37ca4cadea84a83a> ;
-    inv:sourceLocator "§7.13.2 binary connection shorthand", "§7.13.2" .
+    inv:sourceLocator "§7.13.2 Connection Definitions and Usages: binary connection shorthand", "§7.13.2 binary connection shorthand", "§7.13.2" .
 
 <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=241>
     rdf:type inv:EvidenceLocation ;
@@ -401,7 +486,7 @@ package AssemblyExample {
     inv:pdfPage "242"^^xsd:integer ;
     inv:printedPage "210"^^xsd:integer ;
     inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/46e6c0476a6f1f34f367d57e039d56659bff75e41d2e4b3d37ca4cadea84a83a> ;
-    inv:sourceLocator "§8.2.3.12 Ports" .
+    inv:sourceLocator "§8.2.3.12 Ports Graphical Notation: port-def and port-def-name-compartment", "§8.2.3.12 Ports" .
 
 <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=243>
     rdf:type inv:EvidenceLocation ;
@@ -445,12 +530,19 @@ package AssemblyExample {
     inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/46e6c0476a6f1f34f367d57e039d56659bff75e41d2e4b3d37ca4cadea84a83a> ;
     inv:sourceLocator "§8.3.11.2 PartDefinition", "§8.3.11.3 PartUsage" .
 
+<https://www.omg.org/spec/SysML/2.0/Language/PDF#page=326>
+    rdf:type inv:EvidenceLocation ;
+    inv:pdfPage "326"^^xsd:integer ;
+    inv:printedPage "294"^^xsd:integer ;
+    inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/46e6c0476a6f1f34f367d57e039d56659bff75e41d2e4b3d37ca4cadea84a83a> ;
+    inv:sourceLocator "§8.3.12.5 PortDefinition: description, general classes, attribute and constraints" .
+
 <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=327>
     rdf:type inv:EvidenceLocation ;
     inv:pdfPage "327"^^xsd:integer ;
     inv:printedPage "295"^^xsd:integer ;
     inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/46e6c0476a6f1f34f367d57e039d56659bff75e41d2e4b3d37ca4cadea84a83a> ;
-    inv:sourceLocator "§8.3.12.6 PortUsage" .
+    inv:sourceLocator "§8.3.12.5 PortDefinition: completion of conjugated-definition constraint and owned-usage constraint", "§8.3.12.6 PortUsage", "§8.3.12.6 PortUsage: checkPortUsageOwnedPortSpecialization" .
 
 <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=330>
     rdf:type inv:EvidenceLocation ;
@@ -485,11 +577,18 @@ package AssemblyExample {
     inv:pdfPage "93"^^xsd:integer ;
     inv:printedPage "61"^^xsd:integer ;
     inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/46e6c0476a6f1f34f367d57e039d56659bff75e41d2e4b3d37ca4cadea84a83a> ;
-    inv:sourceLocator "§7.11.2 Part Definitions and Usages", "§7.11.2" .
+    inv:sourceLocator "§7.11.2 Part Definitions and Usages", "§7.11.2", "§7.12.1 Ports Overview" .
+
+<https://www.omg.org/spec/SysML/2.0/Language/PDF#page=94>
+    rdf:type inv:EvidenceLocation ;
+    inv:pdfPage "94"^^xsd:integer ;
+    inv:printedPage "62"^^xsd:integer ;
+    inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/46e6c0476a6f1f34f367d57e039d56659bff75e41d2e4b3d37ca4cadea84a83a> ;
+    inv:sourceLocator "Table 10, Port Definition", "Table 10, Port Definition: port def declaration" .
 
 <https://www.omg.org/spec/SysML/2.0/Language/PDF#page=95>
     rdf:type inv:EvidenceLocation ;
     inv:pdfPage "95"^^xsd:integer ;
     inv:printedPage "63"^^xsd:integer ;
     inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/46e6c0476a6f1f34f367d57e039d56659bff75e41d2e4b3d37ca4cadea84a83a> ;
-    inv:sourceLocator "§7.12.2–3 Port Definitions and Usages", "§7.12.2–3" .
+    inv:sourceLocator "§7.12.2 Port Definitions and Usages", "§7.12.2 Port Definitions and Usages: FuelingPort and FuelTank", "§7.12.2 Port Definitions and Usages: port definition and typed port usage", "§7.12.2–3 Port Definitions and Usages", "§7.12.2–3 Port Definitions and Usages; Conjugated Port Definitions and Usages", "§7.12.2–3" .

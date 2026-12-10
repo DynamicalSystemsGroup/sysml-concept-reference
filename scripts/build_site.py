@@ -93,7 +93,7 @@ def build(output: Path) -> tuple[int, int]:
                  ROOT / "data/notation-source-index.json", ROOT / "data/notation-reviews.json", ROOT / "data/notation-coverage.json",
                  ROOT / "data/svg-shapes.json", ROOT / "data/parts-ports-audit.json",
                  ROOT / "data/namespace-migration.json", ROOT / "data/concept-profiles.json", ROOT / "data/property-explanations.json", ROOT / "data/profile-reconciliation.json",
-                 ROOT / "data/examples/assembly.sysml",
+                 ROOT / "data/examples/assembly.sysml", ROOT / "data/examples/contextual-ports.sysml",
                  *sorted((ROOT / "data/rdf").glob("*.ttl")), ROOT / "data/rdf/extraction-report.json",
                  *sorted((ROOT / "queries").glob("*.rq"))]
     mapping.update({p: p.relative_to(ROOT).as_posix() for p in downloads})

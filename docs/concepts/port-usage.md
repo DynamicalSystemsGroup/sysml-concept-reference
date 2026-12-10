@@ -1,6 +1,6 @@
 # PortUsage
 
-Status: **draft, source-checked**. Editorial explanation with separately identified source declarations and original illustrative redraws.
+Status: **draft, source-checked**. Editorial explanation with separately identified source declarations and notation evidence.
 
 Describes an interaction point in a structural context, typed by a port definition.
 
@@ -71,7 +71,7 @@ Condition: Preserve end roles and reference-subsetting relationships; do not inf
 
 ## Graphical notation
 
-These are representative, source-checked variants, not an exhaustive notation grammar. The illustrations are original redraws, not official figures.
+These are representative, source-checked variants, not an exhaustive notation grammar. Illustrations are original redraws, not official figures.
 
 ### Full node and boundary port
 

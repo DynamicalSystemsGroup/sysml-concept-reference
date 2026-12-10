@@ -11216,6 +11216,17 @@
     inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/caa65d54f56798bf7582d173f7567e1eea37a49c45984f8bd7df145011cf8c6f> ;
     inv:sourceLocator "xmi:id=Systems-Parts-PartUsage-validatePartUsagePartDefinition" .
 
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-A_conjugatedPortDefinition_originalPortDefinition>
+    dct:source <https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-A_conjugatedPortDefinition_originalPortDefinition> ;
+    rdf:type inv:AssociationRecord, inv:Record ;
+    rdfs:label "A_conjugatedPortDefinition_originalPortDefinition" ;
+    inv:coverage inv:ReferenceOnly ;
+    inv:evidenceStatus inv:Extracted ;
+    inv:language "SysML" ;
+    inv:qualifiedName "SysML::Systems::Ports::A_conjugatedPortDefinition_originalPortDefinition" ;
+    inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/caa65d54f56798bf7582d173f7567e1eea37a49c45984f8bd7df145011cf8c6f> ;
+    inv:sourceLocator "xmi:id=Systems-Ports-A_conjugatedPortDefinition_originalPortDefinition" .
+
 <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-A_portDefinition_definedPort>
     dct:source <https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-A_portDefinition_definedPort> ;
     rdf:type inv:AssociationRecord, inv:Record ;
@@ -11227,16 +11238,123 @@
     inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/caa65d54f56798bf7582d173f7567e1eea37a49c45984f8bd7df145011cf8c6f> ;
     inv:sourceLocator "xmi:id=Systems-Ports-A_portDefinition_definedPort" .
 
-<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition>
-    dct:source <https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortDefinition> ;
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-ConjugatedPortDefinition>
+    dct:source <https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-ConjugatedPortDefinition> ;
     rdf:type inv:MetaclassRecord, inv:Record ;
-    rdfs:label "PortDefinition" ;
+    rdfs:label "ConjugatedPortDefinition" ;
     inv:coverage inv:ReferenceOnly ;
     inv:evidenceStatus inv:Extracted ;
     inv:language "SysML" ;
+    inv:qualifiedName "SysML::Systems::Ports::ConjugatedPortDefinition" ;
+    inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/caa65d54f56798bf7582d173f7567e1eea37a49c45984f8bd7df145011cf8c6f> ;
+    inv:sourceLocator "xmi:id=Systems-Ports-ConjugatedPortDefinition" .
+
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition>
+    dct:description "Defines a reusable kind of interaction point through which external entities can connect to a system or part." ;
+    dct:source <https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortDefinition> ;
+    rdf:type inv:MetaclassRecord, inv:Record ;
+    rdfs:label "PortDefinition" ;
+    inv:coverage inv:DeclaredPropertiesExtracted ;
+    inv:declaresConstraint <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition-checkPortDefinitionSpecialization>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition-derivePortDefinitionConjugatedPortDefinition>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition-validatePortDefinitionConjugatedPortDefinition>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition-validatePortDefinitionOwnedUsagesNotComposite> ;
+    inv:declaresProperty <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition-conjugatedPortDefinition> ;
+    inv:descriptionStatus inv:EditorialSummary ;
+    inv:effectiveProperty <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Classifiers-Classifier-ownedSubclassification>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-differencingType>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-directedFeature>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-endFeature>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-feature>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-featureMembership>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-inheritedFeature>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-inheritedMembership>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-input>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-intersectingType>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-isAbstract>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-isConjugated>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-isSufficient>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-multiplicity>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-output>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-ownedConjugator>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-ownedDifferencing>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-ownedDisjoining>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-ownedEndFeature>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-ownedFeature>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-ownedFeatureMembership>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-ownedIntersecting>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-ownedSpecialization>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-ownedUnioning>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Core-Types-Type-unioningType>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-aliasIds>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-declaredName>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-declaredShortName>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-documentation>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-elementId>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-isImpliedIncluded>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-isLibraryElement>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-name>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-ownedAnnotation>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-ownedElement>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-ownedRelationship>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-owner>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-owningMembership>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-owningNamespace>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-owningRelationship>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-qualifiedName>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-shortName>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Elements-Element-textualRepresentation>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Namespaces-Namespace-importedMembership>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Namespaces-Namespace-member>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Namespaces-Namespace-membership>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Namespaces-Namespace-ownedImport>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Namespaces-Namespace-ownedMember>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Namespaces-Namespace-ownedMembership>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-directedUsage>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-isVariation>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedAction>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedAllocation>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedAnalysisCase>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedAttribute>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedCalculation>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedCase>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedConcern>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedConnection>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedConstraint>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedEnumeration>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedFlow>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedInterface>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedItem>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedMetadata>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedOccurrence>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedPart>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedPort>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedReference>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedRendering>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedRequirement>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedState>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedTransition>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedUsage>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedUseCase>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedVerificationCase>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedView>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-ownedViewpoint>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-usage>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-variant>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-DefinitionAndUsage-Definition-variantMembership>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Occurrences-OccurrenceDefinition-isIndividual>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition-conjugatedPortDefinition> ;
+    inv:evidenceStatus inv:Extracted ;
+    inv:inheritanceEvidence <https://www.omg.org/spec/UML/20161101/UML.xmi#Classifier-inherit> ;
+    inv:isFocus "true"^^xsd:boolean ;
+    inv:language "SysML" ;
+    inv:notationStatus inv:NotYetVerified ;
+    inv:propertyResolutionStatus inv:ExplicitRedefinitionsResolved ;
     inv:qualifiedName "SysML::Systems::Ports::PortDefinition" ;
     inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/caa65d54f56798bf7582d173f7567e1eea37a49c45984f8bd7df145011cf8c6f> ;
-    inv:sourceLocator "xmi:id=Systems-Ports-PortDefinition" .
+    inv:sourceLocator "xmi:id=Systems-Ports-PortDefinition" ;
+    inv:specializes <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Kernel-Structures-Structure>, <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Occurrences-OccurrenceDefinition> ;
+    inv:xmiAttributes "{\"name\": \"PortDefinition\"}" .
+
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition-checkPortDefinitionSpecialization>
+    dct:source <https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortDefinition-checkPortDefinitionSpecialization> ;
+    rdf:type inv:ConstraintRecord, inv:Record ;
+    rdfs:label "checkPortDefinitionSpecialization" ;
+    inv:coverage inv:NameOnly ;
+    inv:declaredOn <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition> ;
+    inv:evidenceStatus inv:Extracted ;
+    inv:executionStatus inv:NotImplemented ;
+    inv:language "SysML" ;
+    inv:qualifiedName "SysML::Systems::Ports::PortDefinition::checkPortDefinitionSpecialization" ;
+    inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/caa65d54f56798bf7582d173f7567e1eea37a49c45984f8bd7df145011cf8c6f> ;
+    inv:sourceLocator "xmi:id=Systems-Ports-PortDefinition-checkPortDefinitionSpecialization" .
+
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition-conjugatedPortDefinition>
+    dct:description "The conjugated port definition derived from this definition’s owned members. Its declared 0..1 bound is refined by the constraint requiring exactly one for a non-conjugated PortDefinition." ;
+    dct:source <https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortDefinition-conjugatedPortDefinition> ;
+    rdf:type inv:ExtractedPropertyRecord, inv:PropertyRecord, inv:Record ;
+    rdfs:label "conjugatedPortDefinition" ;
+    inv:association <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-A_conjugatedPortDefinition_originalPortDefinition> ;
+    inv:coverage inv:ExtractedDeclaration ;
+    inv:declaredOn <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition> ;
+    inv:defaultEncoding "{\"present\": false}" ;
+    inv:defaultStatus inv:NoDeclaredDefault ;
+    inv:descriptionStatus inv:EditorialSummary ;
+    inv:evidenceStatus inv:Extracted ;
+    inv:isDerived "true"^^xsd:boolean ;
+    inv:language "SysML" ;
+    inv:lowerBound "0"^^xsd:integer ;
+    inv:lowerEncoding "{\"attributes\": {\"name\": \"\"}, \"present\": true, \"references\": [], \"type\": \"uml:LiteralInteger\", \"value\": null}" ;
+    inv:normalizationDetail "{\"default\": {\"evidence\": \"https://www.omg.org/spec/UML/20161101/UML.xmi#Property-defaultValue\", \"status\": \"NoDeclaredDefault\", \"value\": null}, \"lower\": {\"basis\": \"UMLLiteralDefault\", \"evidence\": \"https://www.omg.org/spec/UML/20161101/UML.xmi#LiteralInteger-value\", \"value\": 0}, \"qualifiers\": {\"aggregation\": {\"basis\": \"UMLPropertyDefault\", \"evidence\": \"https://www.omg.org/spec/UML/20161101/UML.xmi#Property-aggregation\", \"value\": \"none\"}, \"isDerived\": {\"basis\": \"ExplicitXMI\", \"evidence\": \"https://www.omg.org/spec/UML/20161101/UML.xmi#Property-isDerived\", \"value\": true}, \"isDerivedUnion\": {\"basis\": \"UMLPropertyDefault\", \"evidence\": \"https://www.omg.org/spec/UML/20161101/UML.xmi#Property-isDerivedUnion\", \"value\": false}, \"isOrdered\": {\"basis\": \"UMLPropertyDefault\", \"evidence\": \"https://www.omg.org/spec/UML/20161101/UML.xmi#MultiplicityElement-isOrdered\", \"value\": false}, \"isReadOnly\": {\"basis\": \"UMLPropertyDefault\", \"evidence\": \"https://www.omg.org/spec/UML/20161101/UML.xmi#StructuralFeature-isReadOnly\", \"value\": false}, \"isUnique\": {\"basis\": \"UMLPropertyDefault\", \"evidence\": \"https://www.omg.org/spec/UML/20161101/UML.xmi#MultiplicityElement-isUnique\", \"value\": true}}, \"upper\": {\"basis\": \"ExplicitValue\", \"evidence\": \"https://www.omg.org/spec/UML/20161101/UML.xmi#LiteralUnlimitedNatural-value\", \"value\": 1}}" ;
+    inv:normalizationSource <https://www.omg.org/spec/UML/20161101/UML.xmi#LiteralInteger-value>, <https://www.omg.org/spec/UML/20161101/UML.xmi#LiteralUnlimitedNatural-value>, <https://www.omg.org/spec/UML/20161101/UML.xmi#MultiplicityElement-isOrdered>, <https://www.omg.org/spec/UML/20161101/UML.xmi#MultiplicityElement-isUnique>, <https://www.omg.org/spec/UML/20161101/UML.xmi#Property-aggregation>, <https://www.omg.org/spec/UML/20161101/UML.xmi#Property-defaultValue>, <https://www.omg.org/spec/UML/20161101/UML.xmi#Property-isDerived>, <https://www.omg.org/spec/UML/20161101/UML.xmi#Property-isDerivedUnion>, <https://www.omg.org/spec/UML/20161101/UML.xmi#StructuralFeature-isReadOnly> ;
+    inv:normalizedAggregation "none" ;
+    inv:normalizedIsDerived "true"^^xsd:boolean ;
+    inv:normalizedIsDerivedUnion "false"^^xsd:boolean ;
+    inv:normalizedIsOrdered "false"^^xsd:boolean ;
+    inv:normalizedIsReadOnly "false"^^xsd:boolean ;
+    inv:normalizedIsUnique "true"^^xsd:boolean ;
+    inv:qualifiedName "SysML::Systems::Ports::PortDefinition::conjugatedPortDefinition" ;
+    inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/caa65d54f56798bf7582d173f7567e1eea37a49c45984f8bd7df145011cf8c6f> ;
+    inv:sourceLocator "xmi:id=Systems-Ports-PortDefinition-conjugatedPortDefinition" ;
+    inv:subsets <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/KerML/20250201/Root-Namespaces-Namespace-ownedMember> ;
+    inv:upperBound "1" ;
+    inv:upperEncoding "{\"attributes\": {\"name\": \"\", \"value\": \"1\"}, \"present\": true, \"references\": [], \"type\": \"uml:LiteralUnlimitedNatural\", \"value\": \"1\"}" ;
+    inv:valueType <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-ConjugatedPortDefinition> ;
+    inv:xmiAttributes "{\"isDerived\": \"true\", \"name\": \"conjugatedPortDefinition\"}" .
+
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition-derivePortDefinitionConjugatedPortDefinition>
+    dct:source <https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortDefinition-derivePortDefinitionConjugatedPortDefinition> ;
+    rdf:type inv:ConstraintRecord, inv:Record ;
+    rdfs:label "derivePortDefinitionConjugatedPortDefinition" ;
+    inv:coverage inv:NameOnly ;
+    inv:declaredOn <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition> ;
+    inv:evidenceStatus inv:Extracted ;
+    inv:executionStatus inv:NotImplemented ;
+    inv:language "SysML" ;
+    inv:qualifiedName "SysML::Systems::Ports::PortDefinition::derivePortDefinitionConjugatedPortDefinition" ;
+    inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/caa65d54f56798bf7582d173f7567e1eea37a49c45984f8bd7df145011cf8c6f> ;
+    inv:sourceLocator "xmi:id=Systems-Ports-PortDefinition-derivePortDefinitionConjugatedPortDefinition" .
+
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition-validatePortDefinitionConjugatedPortDefinition>
+    dct:source <https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortDefinition-validatePortDefinitionConjugatedPortDefinition> ;
+    rdf:type inv:ConstraintRecord, inv:Record ;
+    rdfs:label "validatePortDefinitionConjugatedPortDefinition" ;
+    inv:coverage inv:NameOnly ;
+    inv:declaredOn <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition> ;
+    inv:evidenceStatus inv:Extracted ;
+    inv:executionStatus inv:NotImplemented ;
+    inv:language "SysML" ;
+    inv:qualifiedName "SysML::Systems::Ports::PortDefinition::validatePortDefinitionConjugatedPortDefinition" ;
+    inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/caa65d54f56798bf7582d173f7567e1eea37a49c45984f8bd7df145011cf8c6f> ;
+    inv:sourceLocator "xmi:id=Systems-Ports-PortDefinition-validatePortDefinitionConjugatedPortDefinition" .
+
+<https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition-validatePortDefinitionOwnedUsagesNotComposite>
+    dct:source <https://www.omg.org/spec/SysML/20250201/SysML.xmi#Systems-Ports-PortDefinition-validatePortDefinitionOwnedUsagesNotComposite> ;
+    rdf:type inv:ConstraintRecord, inv:Record ;
+    rdfs:label "validatePortDefinitionOwnedUsagesNotComposite" ;
+    inv:coverage inv:NameOnly ;
+    inv:declaredOn <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortDefinition> ;
+    inv:evidenceStatus inv:Extracted ;
+    inv:executionStatus inv:NotImplemented ;
+    inv:language "SysML" ;
+    inv:qualifiedName "SysML::Systems::Ports::PortDefinition::validatePortDefinitionOwnedUsagesNotComposite" ;
+    inv:sourceArtifact <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/source/sha256/caa65d54f56798bf7582d173f7567e1eea37a49c45984f8bd7df145011cf8c6f> ;
+    inv:sourceLocator "xmi:id=Systems-Ports-PortDefinition-validatePortDefinitionOwnedUsagesNotComposite" .
 
 <https://github.com/DynamicalSystemsGroup/sysml-concept-reference/id/SysML/20250201/Systems-Ports-PortUsage>
     dct:description "A usage of a port definition, providing an interaction point in a structural context." ;

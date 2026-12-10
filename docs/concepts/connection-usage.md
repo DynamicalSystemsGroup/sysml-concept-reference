@@ -1,6 +1,6 @@
 # ConnectionUsage
 
-Status: **draft, source-checked**. Editorial explanation with separately identified source declarations and original illustrative redraws.
+Status: **draft, source-checked**. Editorial explanation with separately identified source declarations and notation evidence.
 
 Represents a structural connection with end features. It combines PartUsage and ConnectorAsUsage semantics and retains its own model-element identity.
 
@@ -63,7 +63,7 @@ Condition: Retain the connection end declarations and their reference-subsetting
 
 ## Graphical notation
 
-These are representative, source-checked variants, not an exhaustive notation grammar. The illustrations are original redraws, not official figures.
+These are representative, source-checked variants, not an exhaustive notation grammar. Illustrations are original redraws, not official figures.
 
 ### Binary edge and connection node
 

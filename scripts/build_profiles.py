@@ -76,7 +76,7 @@ def reconcile(graph, profiles, seed):
                        "status": "SelectedFieldsMatch" if not differences else "DifferencesFound",
                        "checked": ["direct bases", "declared property names/types/bounds/derivation/ordering/subsets/redefinitions", "constraint names"],
                        "differences": differences})
-    return {"scope": "Four selected class declarations; not a complete PDF or seed reconciliation", "concepts": report}
+    return {"scope": f"{len(profiles)} selected class declarations; not a complete PDF or seed reconciliation", "concepts": report}
 
 
 def meaning_value(normal):
@@ -93,13 +93,15 @@ def render_markdown(profile, graph, concept, reconciliation):
         return "; ".join(f"[{e['locator']}, printed {e['printed_page']} / PDF {e['pdf_page']}]({e['url']})" for e in entries)
     code = (ROOT / profile["example_file"]).read_text()
     result = resolve_properties(graph, concept)
-    lines = [f"# {profile['name']}", "", "Status: **draft, source-checked**. Editorial explanation with separately identified source declarations and original illustrative redraws.", "", profile["purpose"], "", f"[Original XMI declaration]({profile['concept_source']}). " + refs(profile["evidence"]), "", "## What to understand", ""]
+    lines = [f"# {profile['name']}", "", "Status: **draft, source-checked**. Editorial explanation with separately identified source declarations and notation evidence.", "", profile["purpose"], "", f"[Original XMI declaration]({profile['concept_source']}). " + refs(profile["evidence"]), "", "## What to understand", ""]
     lines.extend("- " + p for p in profile["learning_points"])
     lines += ["", "## Connected example", "", profile["example_focus"], "", "```sysml", code.rstrip(), "```", "", "Verification: **source-reviewed, not parser-validated or executed**. " + refs(profile["example_evidence"]), "", "## Relationships and composition", ""]
     for r in profile["relationships"]:
         target = next(p for p in json.loads((ROOT / "data/concept-profiles.json").read_text())["profiles"] if p["concept_source"] == r["target_source"])
         lines += [f"### {r['kind'].capitalize()}: [{target['name']}]({target['slug']}.md)", "", r["description"], "", "Condition: " + r["condition"], "", refs(r["evidence"]), ""]
-    lines += ["## Graphical notation", "", "These are representative, source-checked variants, not an exhaustive notation grammar. The illustrations are original redraws, not official figures.", ""]
+    depiction = ("Illustrations are original redraws, not official figures." if any(n.get("asset") for n in profile["notations"])
+                 else "This profile records source descriptions only; no profile illustration is supplied.")
+    lines += ["## Graphical notation", "", "These are representative, source-checked variants, not an exhaustive notation grammar. " + depiction, ""]
     for n in profile["notations"]:
         lines += ["### " + n["title"], "", "Context: " + n["context"] + ".", "", n["description"], ""]
         if n.get("asset"):

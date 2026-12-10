@@ -4,11 +4,11 @@ The catalogue describes **language constructs**, rather than a user's SysML mode
 
 ## What is covered
 
-The selected slice contains 17 focus metaclasses and eight supporting ancestors: 25 class declarations, 180 directly owned properties and 218 constraint names. See the generated [extraction report](../data/rdf/extraction-report.json) for exact scope.
+The selected slice contains 18 focus metaclasses and eight supporting ancestors: 26 class declarations, 181 directly owned properties and 222 constraint names. See the generated [extraction report](../data/rdf/extraction-report.json) for exact scope.
 
-Four source-checked draft profiles cover PartUsage, PartDefinition, PortUsage and ConnectionUsage. Their effective property sets contain 113, 82, 111 and 121 declarations respectively. Identity-based inheritance deduplicates diamonds, excludes private inherited members, retains explicit redefinition history and reports independent same-name conflicts. Subsetting does not silently remove a declaration.
+Five source-checked draft profiles cover PartUsage, PartDefinition, PortUsage, PortDefinition and ConnectionUsage. Their generated pages expose the effective property sets. Identity-based inheritance deduplicates diamonds, excludes private inherited members, retains explicit redefinition history and reports independent same-name conflicts. Subsetting does not silently remove a declaration.
 
-Four editorial mechanism records distinguish model ownership, namespace membership, feature context and composition/reference. Qualified relationships include conditions and source evidence; absence means unreviewed, not prohibited. The profiles add 164 property meanings, a connected source-reviewed example and representative graphical notation checked against exact official PDF pages. Original SVG redraws are illustrative, not a complete graphical grammar. See the [profile contract](concept-page-contract.md).
+Four editorial mechanism records distinguish model ownership, namespace membership, feature context and composition/reference. Qualified relationships include conditions and source evidence; absence means unreviewed, not prohibited. The profiles add 165 property meanings, a connected source-reviewed example and representative graphical notation checked against exact official PDF pages. A [second example](examples/contextual-ports.md) adds explicit preservation observations. Original SVG redraws are illustrative, not a complete graphical grammar. See the [profile contract](concept-page-contract.md).
 
 ## Files and representation
 
@@ -77,7 +77,7 @@ The SysML XMI's top-level package URI contains `https://ww.omg.org/...`, while i
 
 Bounds and defaults retain raw XMI encodings beside UML-normalized values and evidence. Absent bound nodes normalize to 1; present numeric literals with omitted values normalize to 0; unlimited upper bounds retain `*`. An absent default node means no declared default. Unsupported expressions remain unsupported: the selected slice includes a `Membership.visibility` InstanceValue outside the four profiles. Qualifier normalization is separate from raw explicit attributes. `Feature::isComposite` must not be confused with an XMI property's `aggregation`.
 
-Not yet implemented: complete metamodel extraction; operations and constraint evaluation; standard libraries; complete syntax/notation mappings; reconciliation of every seed record; model validation or execution. The four-profile reconciliation checks selected structural fields only. SHACL validates catalogue integrity, not SysML conformance. OWL describes catalogue vocabulary rather than executable SysML semantics.
+Not yet implemented: complete metamodel extraction; operations and constraint evaluation; standard libraries; complete syntax/notation mappings; reconciliation of every seed record; model validation or execution. The five-profile reconciliation checks selected structural fields only. SHACL validates catalogue integrity, not SysML conformance. OWL describes catalogue vocabulary rather than executable SysML semantics.
 
 Tests cover provenance, normalization, identity-based inheritance, missing evidence, stale effective sets, reconciliation discrepancies, browser interactions and published links. Source-dependent tests explicitly skip if originals are missing. The Node browser smoke check executes the generated application against a DOM test double; it is not a visual layout test.
 

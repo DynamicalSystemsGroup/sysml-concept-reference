@@ -13,6 +13,8 @@ It contains **98 named entries** from §§8.3.6–8.3.27: 93 metaclasses, 5 enum
 | Resource | Contents |
 |---|---|
 | [Parts and ports reference](docs/parts-and-ports.md) | Connected explanations, scoped reusable components and source-audited rendering gaps |
+| [Contextual reuse and ports example](docs/examples/contextual-ports.md) | Original v2 model, expected observations and deliberate changes for future migration checks |
+| [V1-to-v2 migration crosswalk](docs/research/v1-v2-migration-crosswalk.md) | Source constructs, formal mapping rules, target concepts and preservation questions |
 | [GitHub Pages publishing](docs/publishing.md) | Site build, preview, deployment workflow and update instructions |
 | [Concept browser](docs/concept-browser.html) | Offline browsing of the first RDF slice: meanings, properties, ancestry, mechanisms and source links |
 | [Reusable SVG library](docs/svg-shapes.html) | Standalone components, symbol sprite, manifest, renderer helper and downloadable bundle |
@@ -23,7 +25,7 @@ It contains **98 named entries** from §§8.3.6–8.3.27: 93 metaclasses, 5 enum
 | [Official machine-readable sources](docs/official-machine-readable-specs.md) | Normative artifact URLs, source roles, extraction approach and verification limits |
 | [Research roadmap](docs/roadmap.md) | Work needed to inventory the complete language and its dependencies |
 
-The focused RDF slice derives **17 focus metaclasses plus eight ancestors, 180 declared properties and 218 constraint names** from hash-pinned official XMI. Four source-checked draft profiles cover [PartUsage](docs/concepts/part-usage.md), [PartDefinition](docs/concepts/part-definition.md), [PortUsage](docs/concepts/port-usage.md) and [ConnectionUsage](docs/concepts/connection-usage.md). They include 164 property explanations, effective inherited properties, qualified relationships, connected examples and representative graphical notation with precise official source links.
+The focused RDF slice derives **18 focus metaclasses plus eight ancestors, 181 declared properties and 222 constraint names** from hash-pinned official XMI. Five source-checked draft profiles cover [PartUsage](docs/concepts/part-usage.md), [PartDefinition](docs/concepts/part-definition.md), [PortUsage](docs/concepts/port-usage.md), [PortDefinition](docs/concepts/port-definition.md) and [ConnectionUsage](docs/concepts/connection-usage.md). They include 165 property explanations, effective inherited properties, qualified relationships, connected examples and representative graphical notation with precise official source links.
 
 UML normalization preserves raw encodings and distinguishes missing defaults from literal values. Explicit redefinitions retain their history. Examples remain source-reviewed and have not been executed by a SysML engine. See the [page contract](docs/concept-page-contract.md) and [roadmap](docs/roadmap.md) for boundaries and next work.
 

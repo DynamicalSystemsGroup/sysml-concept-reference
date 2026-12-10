@@ -31,7 +31,7 @@ assert.match(nodes.get('detail').textContent,/113 active; 3 replaced/);
 assert.match(nodes.get('detail').textContent,/No declared default/);
 nodes.get('property-view').value='replaced';nodes.get('property-view').onchange();
 assert.match(nodes.get('detail').textContent,/3 declarations shown/);
-for(const name of ['PartDefinition','PortUsage','ConnectionUsage']){
+for(const name of ['PartDefinition','PortUsage','PortDefinition','ConnectionUsage']){
   vm.runInContext(`choose(items.find(([,c])=>c.name===${JSON.stringify(name)})[0])`,context);
   const text=nodes.get('detail').textContent;
   assert.match(text,/Relationships and composition/);assert.match(text,/Graphical notation/);
@@ -43,4 +43,4 @@ assert.match(nodes.get('detail').textContent,/Declared on Feature/);
 location.hash='#'+encodeURIComponent(JSON.parse(json).concepts[Object.keys(JSON.parse(json).concepts).find(id=>id.endsWith('Systems-Ports-PortUsage'))].id);
 callbacks.hashchange();
 assert.match(nodes.get('detail').textContent,/PortUsage/);
-console.log('Generated application DOM smoke check passed for four profiles, property views, filtering and concept navigation.');
+console.log('Generated application DOM smoke check passed for five profiles, property views, filtering and concept navigation.');
